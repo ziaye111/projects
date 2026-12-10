@@ -1,23 +1,24 @@
-# Projects
+# Project index
 
-My software projects and computer science coursework at the University of Vienna. Each entry links to its source, setup instructions or study notes.
+A guide to my software projects and computer science coursework. Start with the first three if you want to review the design and tests.
 
-## Security
+## Selected engineering work
 
-[ScopeGuard](https://github.com/ziaye111/scopeguard) is a Python command-line tool that checks HTTP headers and TLS connectivity on authorized sites. [Cybersecurity Labs](https://github.com/ziaye111/cybersecurity-labs) contains my write-ups from controlled exercises.
+| Project | What to look at |
+| --- | --- |
+| [My Vienna](https://github.com/ziaye111/my-vienna) | Search, venue discovery, an owner/staff permission model, and a local quote workflow. [Engineering notes](https://github.com/ziaye111/my-vienna/blob/main/docs/engineering-notes.md) and [CI runs](https://github.com/ziaye111/my-vienna/actions). |
+| [ScopeGuard](https://github.com/ziaye111/scopeguard) | Authorized HTTP header and TLS checks, JSON reports, and tests for safe input handling. |
+| [Book Catalogue](https://github.com/ziaye111/cybersecurity-Computer-science-/tree/main/projects/PDP2) | A university project applying domain modelling and ports and adapters with Java, Spring MVC and PostgreSQL. |
 
-## Networking
+## Other applications
 
-My [networking notes](https://github.com/ziaye111/cs-fundamentals/tree/main/network) are the starting point for network fundamentals. ScopeGuard provides an example of how a Python application observes HTTPS connections.
+- [Farm Management](projects/farm-management/) · Django application for inventory, sales and expenses.
+- [SSS Motorsports](projects/sss-motorsports/) · Workshop website with a gallery, review filtering and directions.
 
-## Learning
+## Notes and coursework
 
-[CS Fundamentals](https://github.com/ziaye111/cs-fundamentals) collects Linux, cryptography and scripting exercises. My [programming assignments](https://github.com/ziaye111/cybersecurity-Computer-science-/tree/main/assignments/) and Book Catalogue coursework show how I apply these concepts in code.
+- [Computer Science Fundamentals](https://github.com/ziaye111/cs-fundamentals): Linux, networking, containers, cryptography and scripting.
+- [Cybersecurity Labs](https://github.com/ziaye111/cybersecurity-labs): write-ups from controlled exercises.
+- [Programming and software engineering coursework](https://github.com/ziaye111/cybersecurity-Computer-science-): assignments, project source and design artifacts.
 
-## Development
-
-| Project | Stack | What to explore |
-| --- | --- | --- |
-| [SSS Motorsports](https://github.com/ziaye111/cybersecurity-Computer-science-/tree/main/projects/sss-motorsports/) | Django, JavaScript, CSS | Browse workshop photos, filter customer reviews and get directions. [Website preview](https://rainbow-vacherin-ffd4d0.netlify.app/) |
-| [Book Catalogue](https://github.com/ziaye111/cybersecurity-Computer-science-/tree/main/projects/PDP2/) | Java, Spring MVC, JPA, PostgreSQL | Explore domain modelling and ports and adapters in a university project. |
-| [Farm Management](https://github.com/ziaye111/farm-management) | Python, Django, SQLite | Follow stock movements, purchases and sales through the dashboard. The project includes setup instructions and tests. |
+Each application has a canonical source location. This index links to that source rather than keeping a second copy.
